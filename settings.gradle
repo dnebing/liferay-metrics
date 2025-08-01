@@ -1,13 +1,13 @@
 buildscript {
 	dependencies {
-		classpath group: "com.liferay", name: "com.liferay.gradle.plugins.workspace", version: "1.7.1"
-		classpath group: "net.saliman", name: "gradle-properties-plugin", version: "1.4.6"
+		classpath group: "com.liferay", name: "com.liferay.gradle.plugins.workspace", version: "13.1.2"
+		classpath group: "net.saliman", name: "gradle-properties-plugin", version: "1.6.0"
 	}
 
 	repositories {
 		maven {
-			url "https://cdn.lfrs.sl/repository.liferay.com/nexus/content/groups/public"
-		}
+                        url "https://repository.liferay.com/nexus/content/groups/public"
+                }
 	}
 }
 
