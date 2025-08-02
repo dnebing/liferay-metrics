@@ -7,8 +7,7 @@ Export-Package: com.liferay.metrics,\
   com.codahale.metrics.jvm,\
   com.codahale.metrics.health,\
   com.codahale.metrics.health.annotation,\
-  com.codahale.metrics.health.jvm,\
-  org.slf4j,org.slf4j.spi
+  com.codahale.metrics.health.jvm
 
 Private-Package: com.liferay.metrics.internal
 
